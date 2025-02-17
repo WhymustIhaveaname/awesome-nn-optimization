@@ -61,6 +61,8 @@
 
 
 #### On Loss Surfaces and Generalization of Deep Neural Networks
+- Flat-LoRA: Low-Rank Adaption over a Flat Loss Landscape [Link](https://arxiv.org/abs/2409.14396)
+- Low-Pass Filtering SGD for Recovering Flat Optima in the Deep Learning Optimization Landscape [Link](https://arxiv.org/pdf/2201.08025)
 - Exact solutions to the nonlinear dynamics of learning in deep linear neural networks [Link](https://arxiv.org/abs/1312.6120)
 - QUALITATIVELY CHARACTERIZING NEURAL NETWORK OPTIMIZATION PROBLEMS[[Link]](https://arxiv.org/pdf/1412.6544.pdf)
 - The Loss Surfaces of Multilayer Networks [[Link]](https://arxiv.org/abs/1412.0233)
